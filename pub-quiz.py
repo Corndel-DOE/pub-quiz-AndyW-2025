@@ -29,8 +29,10 @@ for question in quiz_questions:
         print(option)
     
     # Get the user's answer
-    user_answer = input("Your answer (A, B, C, D): ").strip().upper() # Ensuring the input is uppercase for comparison
+    user_answer = input("Your answer (A, B, C, D) or X to exit: ").strip().upper() # Ensuring the input is uppercase for comparison
     
+    if user_answer == "X":
+        exit()
     # Check if the answer is correct
     if user_answer == question["answer"]:
         print("Correct!")
