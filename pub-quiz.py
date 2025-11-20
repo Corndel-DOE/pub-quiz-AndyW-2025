@@ -13,6 +13,11 @@ quiz_questions = [
         "options": ["A) 3", "B) 4", "C) 5", "D) 22"],
         "answer": "B"
     },
+        {
+        "question": "Why did the scarecrow win an award?",
+        "options": ["A) He was outstanding in his field", "B) He had a lot of straw-llent ideas", "C) He was the corniest contestant", "D) He stalked the competition"],
+        "answer": "A"
+    },
     # Learners can add more questions here following the same structure
 ]
 
